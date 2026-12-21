@@ -8,6 +8,22 @@ if "ans1_val" not in st.session_state:
     st.session_state.ans1_val = ""
 if "ans2_val" not in st.session_state:
     st.session_state.ans2_val = ""
+if "ans3_val" not in st.session_state:
+    st.session_state.ans3_val = ""
+if "ans4_val" not in st.session_state:
+    st.session_state.ans4_val = ""
+if "ans5_val" not in st.session_state:
+    st.session_state.ans5_val = ""
+if "ans6_val" not in st.session_state:
+    st.session_state.ans6_val = ""
+if "ans7_val" not in st.session_state:
+    st.session_state.ans7_val = ""
+if "ans8_val" not in st.session_state:
+    st.session_state.ans8_val = ""
+if "ans9_val" not in st.session_state:
+    st.session_state.ans9_val = ""
+if "ans10_val" not in st.session_state:
+    st.session_state.ans10_val = ""
 
 
 
@@ -15,6 +31,14 @@ if "ans2_val" not in st.session_state:
 def reset_game():
     st.session_state.ans1_val = ""  # เคลียร์ค่าช่องข้อ 1
     st.session_state.ans2_val = ""  # เคลียร์ค่าช่องข้อ 2
+    st.session_state.ans1_val = ""  # เคลียร์ค่าช่องข้อ 3
+    st.session_state.ans2_val = ""  # เคลียร์ค่าช่องข้อ 4
+    st.session_state.ans1_val = ""  # เคลียร์ค่าช่องข้อ 5
+    st.session_state.ans2_val = ""  # เคลียร์ค่าช่องข้อ 6
+    st.session_state.ans1_val = ""  # เคลียร์ค่าช่องข้อ 7
+    st.session_state.ans2_val = ""  # เคลียร์ค่าช่องข้อ 8
+    st.session_state.ans1_val = ""  # เคลียร์ค่าช่องข้อ 9
+    st.session_state.ans2_val = ""  # เคลียร์ค่าช่องข้อ 10
     st.session_state.start = time.time()  # เริ่มเวลาใหม่
     st.session_state.is_ended = False  # ปิด Dialog
 
